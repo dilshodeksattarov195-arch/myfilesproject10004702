@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymentcender",
+        "uuid": 22597812,
+        "checksum": "863z8a"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
